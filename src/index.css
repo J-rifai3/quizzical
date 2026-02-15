@@ -204,3 +204,27 @@ div.loading-div {
     justify-content: center;
     gap: 0.5em;
 }
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+/* Yellow blob — top right */
+body::before {
+    background: #FFFAD1;
+    top: -150px;
+    right: -225px;
+}
+
+/* Blue blob — bottom left */
+body::after {
+    background: #DEEBF8;
+    bottom: -200px;
+    left: -200px;
+}
